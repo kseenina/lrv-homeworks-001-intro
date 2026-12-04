@@ -1,0 +1,14 @@
+{
+    "name": "kseenina/lrv-homeworks-001-intro",
+    "description": "Домашнее задание по Composer",
+    "authors": [
+        {
+            "name": "Ksenia Timokhina",
+            "email": "kseenina@gmail.com"
+        }
+    ],
+    "require": {},
+    "require-dev": {
+        "psr/log": "*"
+    }
+}
